@@ -1,0 +1,55 @@
+[project]
+name = "llm-getyoutubetranscript"
+version = "0.1.0"
+description = "YouTube transcripts for LLM: load any YouTube transcript as a fragment or tool with the GetYouTubeTranscript API"
+readme = "README.md"
+authors = [{ name = "TubeAgentKit" }]
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+keywords = [
+    "llm", "youtube", "youtube-transcript", "transcript", "captions", "subtitles",
+    "youtube-captions", "fragments", "llm-plugin", "ai", "summarize",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Multimedia :: Video",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Text Processing",
+]
+dependencies = [
+    "llm>=0.26",
+    "getyoutubetranscript>=0.3.0",
+]
+
+[project.urls]
+Homepage = "https://getyoutubetranscript.com"
+Documentation = "https://getyoutubetranscript.com/docs"
+Repository = "https://github.com/tubeagentkit/llm-getyoutubetranscript"
+Issues = "https://github.com/tubeagentkit/llm-getyoutubetranscript/issues"
+Changelog = "https://github.com/tubeagentkit/llm-getyoutubetranscript/releases"
+"Get an API key" = "https://getyoutubetranscript.com/dashboard"
+
+[project.entry-points.llm]
+getyoutubetranscript = "llm_getyoutubetranscript"
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["llm_getyoutubetranscript"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
