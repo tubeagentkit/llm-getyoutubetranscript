@@ -80,6 +80,8 @@ LLM stores each fragment by content hash in its log database, so follow-up promp
 
 See all registered loaders with `llm fragments loaders`.
 
+If another installed plugin also registers `yt:` (for example `llm-youtube-transcript`), LLM keeps both and renames one prefix to `yt_1:`. Run `llm fragments loaders` to see which prefix points to which plugin.
+
 ## Tool
 
 The plugin registers a `youtube_transcript` [tool](https://llm.datasette.io/en/stable/tools.html), so a model can decide for itself when to fetch a transcript:
