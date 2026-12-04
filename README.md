@@ -19,7 +19,7 @@ llm install llm-getyoutubetranscript
 
 ## Set up your API key
 
-1. Create a free key at [getyoutubetranscript.com/dashboard](https://getyoutubetranscript.com/dashboard). New accounts get 100 credits and no card is needed.
+1. Create a key at [getyoutubetranscript.com/dashboard](https://getyoutubetranscript.com/dashboard). See [pricing](https://getyoutubetranscript.com/pricing) for plans and credits.
 2. Store it in LLM's key store:
 
    ```bash
