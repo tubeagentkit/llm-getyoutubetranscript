@@ -1,6 +1,6 @@
 [project]
 name = "llm-getyoutubetranscript"
-version = "0.1.0"
+version = "0.1.1"
 description = "YouTube transcripts for LLM: load any YouTube transcript as a fragment or tool with the GetYouTubeTranscript API"
 readme = "README.md"
 authors = [{ name = "TubeAgentKit" }]
