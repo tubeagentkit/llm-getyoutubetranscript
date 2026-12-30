@@ -9,6 +9,8 @@ YouTube transcripts for [LLM](https://llm.datasette.io/). Pull the YouTube trans
 llm -f yt:https://youtu.be/5e37ZT3SQbk "summarize this video in five bullet points"
 ```
 
+Setup guide with examples: [YouTube transcripts in the llm CLI](https://getyoutubetranscript.com/integrations/llm-cli).
+
 ## Installation
 
 Install this plugin in the same environment as LLM:
